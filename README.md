@@ -12,7 +12,6 @@
 - Staying active with **sports**, especially **running**.  
 
 ### 📫 How to reach me
-- **Email:** vothanhtong9295@gmail.com  
 - **Facebook:** [Connect with me here](https://www.facebook.com/share/1TT8smTwaq/?mibextid=LQQJ4d)  
 
 ### ⚡ Fun fact
